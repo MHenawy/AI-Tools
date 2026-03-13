@@ -1,0 +1,18 @@
+# Exclude large folders
+models/
+**/*/models/
+python_embeded/
+venv/
+.venv/
+__pycache__/
+*.7z
+*.zip
+*.tar.gz
+
+# Exclude specific large files discovered
+ComfyUI_windows_portable_nvidia.7z
+
+# Exclude temp/log files
+*.log
+tmp/
+temp/
